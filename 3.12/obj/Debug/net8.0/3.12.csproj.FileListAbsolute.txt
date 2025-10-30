@@ -1,0 +1,14 @@
+C:\Users\Rubiko\source\repos\3.12\3.12\bin\Debug\net8.0\3.12.exe
+C:\Users\Rubiko\source\repos\3.12\3.12\bin\Debug\net8.0\3.12.deps.json
+C:\Users\Rubiko\source\repos\3.12\3.12\bin\Debug\net8.0\3.12.runtimeconfig.json
+C:\Users\Rubiko\source\repos\3.12\3.12\bin\Debug\net8.0\3.12.dll
+C:\Users\Rubiko\source\repos\3.12\3.12\bin\Debug\net8.0\3.12.pdb
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\3.12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\3.12.AssemblyInfoInputs.cache
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\3.12.AssemblyInfo.cs
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\3.12.csproj.CoreCompileInputs.cache
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\3.12.dll
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\refint\3.12.dll
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\3.12.pdb
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\3.12.genruntimeconfig.cache
+C:\Users\Rubiko\source\repos\3.12\3.12\obj\Debug\net8.0\ref\3.12.dll
